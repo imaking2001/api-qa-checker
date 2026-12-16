@@ -1,0 +1,6 @@
+﻿URL,상태코드,응답시간(ms),판정
+https://jsonplaceholder.typicode.com/posts/1,200,481.61,PASS
+https://httpbin.org/status/404,404,870.06,FAIL
+https://httpbin.org/status/500,500,851.32,FAIL
+https://httpbin.org/delay/3,TIMEOUT,2672.85,FAIL
+https://this-domain-does-not-exist-12345.com,ERROR,19.72,FAIL
